@@ -1,0 +1,22 @@
+# Core Data & Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+yfinance>=0.2.0
+
+# Statistics & Regression
+scipy>=1.10.0
+statsmodels>=0.14.0
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Web Dashboard
+streamlit>=1.29.0
+
+# Data Fetching
+pandas-datareader>=0.10.0
+
+# Technical Analysis (if you used ta library)
+ta>=0.11.0
